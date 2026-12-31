@@ -1,0 +1,13 @@
+class: AppUserRecord
+table: app_users
+fields:
+  name: String
+  email: String
+  passwordHash: String
+  passwordSalt: String
+  lastSeenAt: DateTime?
+  createdAt: DateTime
+indexes:
+  app_user_email_idx:
+    fields: email
+    unique: true

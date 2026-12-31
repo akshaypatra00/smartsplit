@@ -1,0 +1,11 @@
+class: EmailOtp
+table: email_otps
+fields:
+  email: String
+  code: String
+  expiresAt: DateTime
+  createdAt: DateTime
+indexes:
+  email_otp_unique_idx:
+    fields: email
+    unique: true

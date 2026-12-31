@@ -1,0 +1,6 @@
+class: GroupUpdateEvent
+fields:
+  groupId: int
+  eventType: String
+  message: String
+  timestamp: DateTime

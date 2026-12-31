@@ -1,0 +1,12 @@
+class: Settlement
+table: settlements
+fields:
+  groupId: int, relation(parent=groups)
+  fromUserId: int
+  toUserId: int
+  amount: double
+  method: String
+  createdAt: DateTime
+indexes:
+  settlement_group_created_idx:
+    fields: groupId, createdAt

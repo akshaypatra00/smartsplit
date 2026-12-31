@@ -1,0 +1,11 @@
+class: ChatMessage
+table: chat_messages
+fields:
+  groupId: int, relation(parent=groups)
+  senderUserId: int
+  senderName: String
+  text: String
+  createdAt: DateTime
+indexes:
+  chat_group_created_idx:
+    fields: groupId, createdAt

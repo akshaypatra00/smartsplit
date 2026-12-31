@@ -1,0 +1,7 @@
+class: SimplifiedDebt
+fields:
+  fromUserId: int
+  fromUserName: String
+  toUserId: int
+  toUserName: String
+  amount: double

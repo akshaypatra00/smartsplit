@@ -1,0 +1,17 @@
+name: splitsmart_server
+description: Serverpod backend for SplitSmart group expense splitter.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  serverpod: 3.4.14
+  http: ^1.2.2
+  crypto: ^3.0.5
+  mailer: ^6.1.2
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0

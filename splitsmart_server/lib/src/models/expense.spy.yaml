@@ -1,0 +1,18 @@
+class: Expense
+table: expenses
+fields:
+  groupId: int, relation(parent=groups)
+  paidByUserId: int
+  title: String
+  amount: double
+  category: String
+  splitType: String
+  splitJson: String
+  status: String?
+  notificationsSent: bool?
+  receiptUrl: String?
+  notes: String?
+  createdAt: DateTime
+indexes:
+  expense_group_created_idx:
+    fields: groupId, createdAt

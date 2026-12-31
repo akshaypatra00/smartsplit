@@ -1,0 +1,12 @@
+class: GroupMember
+table: group_members
+fields:
+  groupId: int, relation(parent=groups)
+  userId: int
+  displayName: String
+  email: String
+  joinedAt: DateTime
+indexes:
+  group_member_unique_idx:
+    fields: groupId, userId
+    unique: true

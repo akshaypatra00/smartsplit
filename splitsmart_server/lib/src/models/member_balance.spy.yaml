@@ -1,0 +1,7 @@
+class: MemberBalance
+fields:
+  userId: int
+  displayName: String
+  totalPaid: double
+  totalShare: double
+  netBalance: double

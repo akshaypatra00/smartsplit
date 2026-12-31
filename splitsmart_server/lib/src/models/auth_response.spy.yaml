@@ -1,0 +1,5 @@
+class: AuthResponse
+fields:
+  userId: int
+  name: String
+  email: String

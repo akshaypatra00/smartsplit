@@ -1,0 +1,33 @@
+ai:
+  - parseReceiptImage:
+  - parseNaturalLanguageExpense:
+  - processVoiceCommand:
+auth:
+  - sendOtp:
+  - verifyOtpAndSignUp:
+  - signUp:
+  - signIn:
+chat:
+  - pingPresence:
+  - markOffline:
+  - sendMessage:
+  - listMessages:
+  - watchMessages:
+expense:
+  - addExpense:
+  - confirmExpense:
+  - listExpenses:
+  - deleteExpense:
+group:
+  - createGroup:
+  - joinGroupByCode:
+  - getUserGroups:
+  - getMembers:
+groupStream:
+  - watchGroup:
+settlement:
+  - getBalances:
+  - getSimplifiedDebts:
+  - listSettlements:
+  - recordSettlement:
+  - sendPaymentReminder:

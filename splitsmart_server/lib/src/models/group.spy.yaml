@@ -1,0 +1,11 @@
+class: Group
+table: groups
+fields:
+  name: String
+  inviteCode: String
+  createdBy: int
+  createdAt: DateTime
+indexes:
+  group_invite_code_idx:
+    fields: inviteCode
+    unique: true
